@@ -223,10 +223,10 @@ describe('Lines of business section', () => {
 // ── Navigation ────────────────────────────────────────────────────────────────
 
 describe('Navigation', () => {
-    test('Explore Careers hero button navigates to /career-opportunities', async () => {
+    test('Explore Careers hero button navigates to /employment', async () => {
         renderHome();
         await userEvent.click(screen.getAllByRole('button', { name: /explore careers/i })[0]);
-        expect(mockNavigate).toHaveBeenCalledWith('/career-opportunities');
+        expect(mockNavigate).toHaveBeenCalledWith('/employment');
     });
 
     test('Find Staff button navigates to /staffing-solutions', async () => {
@@ -241,11 +241,11 @@ describe('Navigation', () => {
         expect(mockNavigate).toHaveBeenCalledWith('/about');
     });
 
-    test('Explore Careers section button navigates to /career-opportunities', async () => {
+    test('Explore Careers section button navigates to /employment', async () => {
         renderHome();
         const buttons = screen.getAllByRole('button', { name: /explore careers/i });
         await userEvent.click(buttons[buttons.length - 1]);
-        expect(mockNavigate).toHaveBeenCalledWith('/career-opportunities');
+        expect(mockNavigate).toHaveBeenCalledWith('/employment');
     });
 
     test('Staffing Solutions button navigates to /staffing-solutions', async () => {
