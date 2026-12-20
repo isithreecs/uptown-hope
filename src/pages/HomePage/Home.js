@@ -34,7 +34,7 @@ export const HERO_ACTIONS = [
     {
         audience: 'For Job Seekers',
         label:    'Explore Careers',
-        path:     '/career-opportunities',
+        path:     '/employment',
         primary:  false,
     },
 ];
@@ -447,7 +447,7 @@ const Home = () => {
                         Short-term, long-term, or permanent — the choice is yours.
                     </Typography>
                     <Button
-                        onClick={() => navigate('/career-opportunities')}
+                        onClick={() => navigate('/employment')}
                         sx={{
                             mt: 4,
                             alignSelf: 'center',
